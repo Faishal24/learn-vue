@@ -1,11 +1,37 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import InterpolationCard from './components/InterpolationCard.vue'
+import DisabledButtonCard from './components/DisabledButtonCard.vue'
+import ExpressionBinding from './components/ExpressionBinding.vue'
+import ConditionalCard from './components/ConditionalCard.vue'
+import ReactiveCard from './components/ReactiveCard.vue'
+import ClassBindingCard from './components/ClassBindingCard.vue'
+import MappingCard from './components/MappingCard.vue'
+import EventHandlingCard from './components/EventHandlingCard.vue'
+import FormInputBinding from './components/FormInputBinding.vue'
+import ComponentBasicCard from './components/ComponentBasicCard.vue'
+</script>
 
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <div class="wrapper">
+    <InterpolationCard />
+    <DisabledButtonCard />
+    <ExpressionBinding />
+    <ConditionalCard />
+    <ReactiveCard />
+    <ClassBindingCard />
+    <MappingCard />
+    <EventHandlingCard />
+    <FormInputBinding />
+    <ComponentBasicCard />
+  </div>
 </template>
 
-<style scoped></style>
+<style scoped>
+.wrapper {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  padding: 64px;
+  /* align-items: start; */
+}
+</style>
