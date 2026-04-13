@@ -9,6 +9,8 @@
   </div>
 </template>
 
-<script setup lang="ts"></script>
+<script setup lang="ts">
+defineEmits(['decrease-text', 'enlarge-text'])
+</script>
 
 <style lang="scss" scoped></style>
